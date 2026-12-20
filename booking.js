@@ -150,7 +150,7 @@ const { chromium } = require('playwright');
 
         // 10. Booking submission
         // Uncomment only when you are ready to proceed.
-        // await page.click('#BookNowBtn');
+        await page.click('#BookNowBtn');
 
     } catch (error) {
         console.error("Automation error:", error);
