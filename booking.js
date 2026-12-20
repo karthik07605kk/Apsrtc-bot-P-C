@@ -30,7 +30,7 @@ const { chromium } = require('playwright');
       await page.click('.ui-datepicker-next');
       await page.waitForTimeout(500);
     }
-    await page.locator('.ui-datepicker-group-first >> a.ui-state-default:has-text("14")').click();
+    await page.locator('.ui-datepicker-group-first >> a.ui-state-default:has-text("20")').click();
 
     // 3. Search
     await page.click('#searchBtn');
