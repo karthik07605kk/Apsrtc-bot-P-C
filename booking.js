@@ -26,7 +26,7 @@ const { chromium } = require('playwright');
     while (true) {
       const month = await page.locator('.ui-datepicker-month').first().innerText();
       const year = await page.locator('.ui-datepicker-year').first().innerText();
-      if (month.includes('July') && year.includes('2026')) break;
+      if (month.includes('January') && year.includes('2027')) break;
       await page.click('.ui-datepicker-next');
       await page.waitForTimeout(500);
     }
