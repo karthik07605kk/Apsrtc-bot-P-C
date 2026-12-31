@@ -76,7 +76,7 @@ const { chromium } = require('playwright');
         }
 
         await page.locator(
-            '.ui-datepicker-group-first >> a.ui-state-default:has-text("20")'
+            '.ui-datepicker-group-first >> a.ui-state-default:has-text("21")'
         ).click();
 
         console.log("Journey date selected");
@@ -110,7 +110,7 @@ const { chromium } = require('playwright');
         console.log("Selecting Seat Number 35...");
 
         const seat = page.locator(
-            'li.availSeatClassS[title*="Seat:35"]'
+            'li.availSeatClassS[title*="Seat:47"]'
         );
 
         await seat.waitFor({
